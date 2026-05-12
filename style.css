@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    color: #424551;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1230px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+.header {
+    padding: 20px 0;
+    background-color: rgb(254, 221, 208) 
+}
+
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.logo a {
+    font-weight: 900;
+    font-size: 24px;
+    color: #1E212C;
+}
+
+
+
+.logo span {
+    color: #FF3F3A;
+}
+
+.nav-menu ul {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-menu a {
+    color: #424551;
+    font-weight: 700;
+}
+
+.nav-menu a:hover {
+    color: #FF3F3A;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.btn {
+    padding: 12px 32px;
+    border-radius: 4px;
+    font-weight: 700;
+    display: inline-block;
+    cursor: pointer;
+}
+
+
+
+.btn-primary {
+    background-color: #cf1d16;
+    color: white;
+}
+
+.btn-outline {
+    border
+    : 1px solid #972f2c;
+    color: #FF3F3A;
+}
+
+.login-link {
+    color: #424551;
+    font-size: 14px;
+}
+.hero {
+    background-color: #f8cdc9;
+    padding: 80px 0 60px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+.hero-text {
+    max-width: 500px;
+}
+
+.play-video {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+
+
+.play-icon {
+    background: #bd2c27;
+    color: white;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+
+
+
+.hero-text h1 {
+    font-size: 64px;
+    line-height: 1.2;
+    color: #1E212C;
+    margin-bottom: 40px;
+    font-weight: 900;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 20px;
+}
+
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+
+
+
+
+.stat-item {
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stat-item span {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1E212C;
+}
+.sub{
+    margin-top: 200px;
+}
+
+.page, .page2, .steps, .cta, .for, .program, .like, .about, .request, .related, .video, .value, .direct, .team, .blog, .carusel {
+    margin-top: 200px;
+}
+
+
+.page3{
+    margin-top: 200px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.certificate{
+    margin: 200px;
+}
+
+
+.norm{
+    background-image: url(Background.png);
+    margin-top: 200px;
+}
+
+
+.blog{
+    margin-top: 200px;
+}
+
+
+.footer{
+    margin-top: -10px;
+}
+
+
+
+.page2{
+    margin-top: 200px;
+}
+
+.page5{
+    margin-top: -10px;
+}
+button{
+    width: 200px;
+    height: 30px;
+    margin-left: 88%;
+    margin-bottom: -20px;
+}
+.footer-btn {
+    position: absolute;
+    width: 150px;
+    bottom: 15px;
+    right: 100px;
+    background-color: #FF3F3A;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.footer-btn:hover {
+    background-color: #e53531;
+    box-shadow: 0px 4px 8px rgba(255, 63, 58, 0.4);
+}
+.site{
+    width: 100%;
+}
+.sidebar{
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: auto auto;
+    margin-left: 200px;
+}
